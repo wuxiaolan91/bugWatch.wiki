@@ -7,3 +7,11 @@
 ## CSS
 ## Vue 文件
 template 写在前面， script 标签写在其后， style 标签写在最后
+```
+<template>
+</template>
+<script>
+</script>
+<style>
+</style>
+```

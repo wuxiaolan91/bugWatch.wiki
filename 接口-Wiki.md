@@ -1,4 +1,4 @@
-## bug/watch
+## api/bug/watch
 ### method: GET
 ### req
 - time：String 当前时间 ( new Date )
@@ -7,7 +7,7 @@
 - pageUrl：String 当前页面地址
 - [error]: String window.onerror 里 error.stack
 - [errorType]: String window.onerror 里 error.name
-## bug/list
+## api/bug/list
 ### method: GET
 ### req
 none
@@ -21,7 +21,7 @@ none
 - ua: String,  报错页面的user-agent
 - time: Date  报错的时间
 
-## api//user/login 登录接口
+## api/user/login 登录接口
 ### req
 - name: String,
 - password: String

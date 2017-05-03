@@ -25,8 +25,7 @@ chore: 调整下index.js格式
 ```
 test: 测试微信jssdk在stage2是否好使
 ```
-## fix:	
-为了解决某bug而提交的代码
+## fix:	 为了解决某bug而提交的代码
 
 推荐格式1：
 ```

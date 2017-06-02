@@ -1,0 +1,1 @@
+20170602. 从选择最常用的echarts.min.js到选择定制版。 echarts的大小从526kb -> 325kb.
